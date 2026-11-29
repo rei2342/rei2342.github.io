@@ -1,4 +1,4 @@
-# 日次パトロール 2026-11-28
+# 日次パトロール 2026-11-29
 
 直近14日
 
@@ -12,31 +12,29 @@
 
 SNS由来の着地は0件。
 
-2026-11-14 以降の投稿がまだ無いので、遷移率は次の投稿から出る。
+2026-11-15 以降の投稿がまだ無いので、遷移率は次の投稿から出る。
 
 ### 着地ページ 上位
 
 | 着地ページ | セッション |
 |---|---|
+| / | 4 |
 | /core-image-english-words/ | 4 |
 | /take-core-image/ | 4 |
-| / | 3 |
 | /present-core-image/ | 3 |
+| /working-holiday-english-anxiety/ | 2 |
 | (not set) | 1 |
-| /canada-working-holiday-cost/ | 1 |
-| /category/英会話サービス比較/ | 1 |
 | /cebu-beginner-mistakes-design/ | 1 |
 | /english-conversation-daily-effectiveness/ | 1 |
 | /english-meeting-transcription-checklist/ | 1 |
 | /english-study-method-30s/ | 1 |
+| /online-english-lessons-90-days-success/ | 1 |
 | /philippines-english-study-after-return/ | 1 |
-| /philippines-study-abroad-adult-costs/ | 1 |
 | /put-core-image/ | 1 |
 | /put-on-core-image/ | 1 |
 | /set-core-image/ | 1 |
 | /spring-core-image/ | 1 |
 | /working-holiday-age-30/ | 1 |
-| /working-holiday-english-anxiety/ | 1 |
 | /お問い合わせ/ | 1 |
 
 ## ③ アフィリエイトリンクのクリック
