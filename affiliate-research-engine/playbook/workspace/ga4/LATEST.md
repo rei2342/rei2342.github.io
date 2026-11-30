@@ -1,15 +1,15 @@
-# GA4 アクセス 2026-11-29
+# GA4 アクセス 2026-11-30
 
 プロパティ 548880365 / 直近14日（当日を含む・当日分は確定前）
 
-- セッション **30** / ユーザー **29** / ページビュー **29**
+- セッション **29** / ユーザー **28** / ページビュー **28**
 
 ## 流入元
 
 | 参照元 | メディア | セッション | ユーザー |
 |---|---|---|---|
 | (direct) | (none) | 20 | 20 |
-| google | organic | 6 | 5 |
+| google | organic | 5 | 4 |
 | bing | organic | 2 | 2 |
 | (not set) | (not set) | 1 | 1 |
 | duckduckgo | organic | 1 | 1 |
@@ -36,7 +36,6 @@
 | /philippines-english-study-after-return/ | (direct) | 1 |
 | /present-core-image/ | bing | 1 |
 | /put-core-image/ | (direct) | 1 |
-| /put-on-core-image/ | google | 1 |
 | /set-core-image/ | (direct) | 1 |
 | /spring-core-image/ | (direct) | 1 |
 | /working-holiday-age-30/ | (direct) | 1 |
@@ -64,7 +63,6 @@
 | 1 | 1 | 0.0分 | /online-english-lessons-90-days-success/ |
 | 1 | 1 | 0.0分 | /philippines-english-study-after-return/ |
 | 1 | 1 | 0.0分 | /put-core-image/ |
-| 1 | 1 | 0.3分 | /put-on-core-image/ |
 | 1 | 1 | 0.0分 | /set-core-image/ |
 | 1 | 1 | 0.0分 | /spring-core-image/ |
 | 1 | 1 | 0.0分 | /working-holiday-age-30/ |
