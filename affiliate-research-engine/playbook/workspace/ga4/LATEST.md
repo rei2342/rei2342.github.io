@@ -1,4 +1,4 @@
-# GA4 アクセス 2026-11-30
+# GA4 アクセス 2026-12-01
 
 プロパティ 548880365 / 直近14日（当日を含む・当日分は確定前）
 
@@ -8,8 +8,8 @@
 
 | 参照元 | メディア | セッション | ユーザー |
 |---|---|---|---|
-| (direct) | (none) | 20 | 20 |
-| google | organic | 5 | 4 |
+| (direct) | (none) | 19 | 19 |
+| google | organic | 6 | 5 |
 | bing | organic | 2 | 2 |
 | (not set) | (not set) | 1 | 1 |
 | duckduckgo | organic | 1 | 1 |
@@ -18,7 +18,7 @@
 
 | 着地ページ | 参照元 | セッション |
 |---|---|---|
-| / | (direct) | 4 |
+| / | (direct) | 6 |
 | /present-core-image/ | google | 2 |
 | /take-core-image/ | (direct) | 2 |
 | /take-core-image/ | google | 2 |
@@ -35,10 +35,8 @@
 | /online-english-lessons-90-days-success/ | (direct) | 1 |
 | /philippines-english-study-after-return/ | (direct) | 1 |
 | /present-core-image/ | bing | 1 |
-| /put-core-image/ | (direct) | 1 |
-| /set-core-image/ | (direct) | 1 |
 | /spring-core-image/ | (direct) | 1 |
-| /working-holiday-age-30/ | (direct) | 1 |
+| /spring-core-image/ | google | 1 |
 | /お問い合わせ/ | (direct) | 1 |
 
 ### そのうちSNS由来だけ
@@ -51,10 +49,11 @@
 
 | PV | セッション | 平均滞在 | ページ |
 |---|---|---|---|
-| 4 | 4 | 0.0分 | / |
-| 4 | 4 | 0.7分 | /core-image-english-words/ |
+| 6 | 6 | 0.0分 | / |
+| 4 | 4 | 0.8分 | /core-image-english-words/ |
 | 4 | 4 | 0.0分 | /take-core-image/ |
 | 3 | 3 | 0.7分 | /present-core-image/ |
+| 2 | 2 | 0.5分 | /spring-core-image/ |
 | 2 | 2 | 0.0分 | /working-holiday-english-anxiety/ |
 | 1 | 1 | 0.0分 | /cebu-beginner-mistakes-design/ |
 | 1 | 1 | 0.0分 | /english-conversation-daily-effectiveness/ |
@@ -62,10 +61,6 @@
 | 1 | 1 | 0.0分 | /english-study-method-30s/ |
 | 1 | 1 | 0.0分 | /online-english-lessons-90-days-success/ |
 | 1 | 1 | 0.0分 | /philippines-english-study-after-return/ |
-| 1 | 1 | 0.0分 | /put-core-image/ |
-| 1 | 1 | 0.0分 | /set-core-image/ |
-| 1 | 1 | 0.0分 | /spring-core-image/ |
-| 1 | 1 | 0.0分 | /working-holiday-age-30/ |
 | 1 | 1 | 0.0分 | /お問い合わせ/ |
 | 0 | 1 | 0.0分 | /articles/page/10/ |
 
