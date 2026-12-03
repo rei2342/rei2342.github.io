@@ -1,15 +1,15 @@
-# GA4 アクセス 2026-12-01
+# GA4 アクセス 2026-12-03
 
 プロパティ 548880365 / 直近14日（当日を含む・当日分は確定前）
 
-- セッション **29** / ユーザー **28** / ページビュー **28**
+- セッション **34** / ユーザー **31** / ページビュー **32**
 
 ## 流入元
 
 | 参照元 | メディア | セッション | ユーザー |
 |---|---|---|---|
-| (direct) | (none) | 19 | 19 |
-| google | organic | 6 | 5 |
+| (direct) | (none) | 23 | 21 |
+| google | organic | 7 | 6 |
 | bing | organic | 2 | 2 |
 | (not set) | (not set) | 1 | 1 |
 | duckduckgo | organic | 1 | 1 |
@@ -23,8 +23,10 @@
 | /take-core-image/ | (direct) | 2 |
 | /take-core-image/ | google | 2 |
 | /working-holiday-english-anxiety/ | (direct) | 2 |
+|  | (direct) | 1 |
 | (not set) | (not set) | 1 |
 | /cebu-beginner-mistakes-design/ | (direct) | 1 |
+| /come-core-image/ | google | 1 |
 | /core-image-english-words/ | (direct) | 1 |
 | /core-image-english-words/ | bing | 1 |
 | /core-image-english-words/ | duckduckgo | 1 |
@@ -37,7 +39,10 @@
 | /present-core-image/ | bing | 1 |
 | /spring-core-image/ | (direct) | 1 |
 | /spring-core-image/ | google | 1 |
+| /toeic-600-plateau-breakthrough-study/ | (direct) | 1 |
 | /お問い合わせ/ | (direct) | 1 |
+| /カナダワーホリ、学校に行くかどうかで何が変わ/ | (direct) | 1 |
+| /カナダワーホリの貯金は月いくら？-目標額別に、/ | (direct) | 1 |
 
 ### そのうちSNS由来だけ
 
@@ -56,11 +61,15 @@
 | 2 | 2 | 0.5分 | /spring-core-image/ |
 | 2 | 2 | 0.0分 | /working-holiday-english-anxiety/ |
 | 1 | 1 | 0.0分 | /cebu-beginner-mistakes-design/ |
+| 1 | 1 | 0.1分 | /come-core-image/ |
 | 1 | 1 | 0.0分 | /english-conversation-daily-effectiveness/ |
 | 1 | 1 | 0.0分 | /english-meeting-transcription-checklist/ |
 | 1 | 1 | 0.0分 | /english-study-method-30s/ |
 | 1 | 1 | 0.0分 | /online-english-lessons-90-days-success/ |
 | 1 | 1 | 0.0分 | /philippines-english-study-after-return/ |
+| 1 | 1 | 0.0分 | /toeic-600-plateau-breakthrough-study/ |
 | 1 | 1 | 0.0分 | /お問い合わせ/ |
+| 1 | 2 | 0.0分 | /カナダワーホリ、学校に行くかどうかで何が変わ/ |
+| 1 | 1 | 0.0分 | /カナダワーホリの貯金は月いくら？-目標額別に、/ |
 | 0 | 1 | 0.0分 | /articles/page/10/ |
 
