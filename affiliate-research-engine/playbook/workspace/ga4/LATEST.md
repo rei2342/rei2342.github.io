@@ -1,14 +1,14 @@
-# GA4 アクセス 2026-12-06
+# GA4 アクセス 2026-12-07
 
 プロパティ 548880365 / 直近14日（当日を含む・当日分は確定前）
 
-- セッション **28** / ユーザー **26** / ページビュー **26**
+- セッション **29** / ユーザー **27** / ページビュー **27**
 
 ## 流入元
 
 | 参照元 | メディア | セッション | ユーザー |
 |---|---|---|---|
-| (direct) | (none) | 23 | 21 |
+| (direct) | (none) | 24 | 22 |
 | google | organic | 3 | 3 |
 | (not set) | (not set) | 1 | 1 |
 | duckduckgo | organic | 1 | 1 |
@@ -17,7 +17,7 @@
 
 | 着地ページ | 参照元 | セッション |
 |---|---|---|
-| / | (direct) | 4 |
+| / | (direct) | 5 |
 | /english-conversation-daily-effectiveness/ | (direct) | 2 |
 | /working-holiday-english-anxiety/ | (direct) | 2 |
 | (not set) | (direct) | 1 |
@@ -51,7 +51,7 @@
 
 | PV | セッション | 平均滞在 | ページ |
 |---|---|---|---|
-| 4 | 4 | 0.0分 | / |
+| 5 | 5 | 0.4分 | / |
 | 3 | 3 | 0.8分 | /core-image-english-words/ |
 | 2 | 2 | 0.0分 | /english-conversation-daily-effectiveness/ |
 | 2 | 2 | 0.5分 | /spring-core-image/ |
