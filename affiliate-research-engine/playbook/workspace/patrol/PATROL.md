@@ -1,4 +1,4 @@
-# 日次パトロール 2026-12-10
+# 日次パトロール 2026-12-11
 
 直近14日
 
@@ -8,18 +8,18 @@
 
 ## ② 記事に着地した数（GA4 / プロパティ548880365）
 
-- 全流入 **33** セッション / うちSNS由来 **0**
+- 全流入 **34** セッション / うちSNS由来 **0**
 
 SNS由来の着地は0件。
 
-2026-11-26 以降の投稿がまだ無いので、遷移率は次の投稿から出る。
+2026-11-27 以降の投稿がまだ無いので、遷移率は次の投稿から出る。
 
 ### 着地ページ 上位
 
 | 着地ページ | セッション |
 |---|---|
 | / | 8 |
-| /spring-core-image/ | 2 |
+| /spring-core-image/ | 5 |
 | /working-holiday-english-anxiety/ | 2 |
 | /カナダワーホリ、学校に行くかどうかで何が変わ/ | 2 |
 | (not set) | 1 |
@@ -30,7 +30,6 @@ SNS由来の着地は0件。
 | /core-image-english-words/ | 1 |
 | /domestic-immersion-english-continuous-learning/ | 1 |
 | /english-conversation-daily-effectiveness/ | 1 |
-| /english-study-method-30s/ | 1 |
 | /move-abroad-without-english/ | 1 |
 | /online-english-lessons-90-days-success/ | 1 |
 | /ryugaku-soudan-shitsumon-10/ | 1 |
@@ -38,6 +37,7 @@ SNS由来の着地は0件。
 | /toeic-600-plateau-breakthrough-study/ | 1 |
 | /working-holiday-age-limit-strategy/ | 1 |
 | /working-holiday-savings-amount/ | 1 |
+| /カナダワーホリの貯金は月いくら？-目標額別に、/ | 1 |
 
 ## ③ アフィリエイトリンクのクリック
 
