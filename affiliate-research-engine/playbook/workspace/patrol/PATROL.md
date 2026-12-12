@@ -1,4 +1,4 @@
-# 日次パトロール 2026-12-11
+# 日次パトロール 2026-12-12
 
 直近14日
 
@@ -12,16 +12,16 @@
 
 SNS由来の着地は0件。
 
-2026-11-27 以降の投稿がまだ無いので、遷移率は次の投稿から出る。
+2026-11-28 以降の投稿がまだ無いので、遷移率は次の投稿から出る。
 
 ### 着地ページ 上位
 
 | 着地ページ | セッション |
 |---|---|
 | / | 8 |
-| /spring-core-image/ | 5 |
-| /working-holiday-english-anxiety/ | 2 |
+| /spring-core-image/ | 4 |
 | /カナダワーホリ、学校に行くかどうかで何が変わ/ | 2 |
+|  | 1 |
 | (not set) | 1 |
 | /adult-english-pronunciation-age/ | 1 |
 | /ai-eikaiwa-vs-online-eikaiwa/ | 1 |
@@ -32,12 +32,12 @@ SNS由来の着地は0件。
 | /english-conversation-daily-effectiveness/ | 1 |
 | /move-abroad-without-english/ | 1 |
 | /online-english-lessons-90-days-success/ | 1 |
+| /run-core-image/ | 1 |
 | /ryugaku-soudan-shitsumon-10/ | 1 |
 | /sitemap.html | 1 |
 | /toeic-600-plateau-breakthrough-study/ | 1 |
 | /working-holiday-age-limit-strategy/ | 1 |
-| /working-holiday-savings-amount/ | 1 |
-| /カナダワーホリの貯金は月いくら？-目標額別に、/ | 1 |
+| /working-holiday-english-anxiety/ | 1 |
 
 ## ③ アフィリエイトリンクのクリック
 
