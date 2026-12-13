@@ -1,4 +1,4 @@
-# 日次パトロール 2026-12-12
+# 日次パトロール 2026-12-13
 
 直近14日
 
@@ -8,11 +8,11 @@
 
 ## ② 記事に着地した数（GA4 / プロパティ548880365）
 
-- 全流入 **34** セッション / うちSNS由来 **0**
+- 全流入 **33** セッション / うちSNS由来 **0**
 
 SNS由来の着地は0件。
 
-2026-11-28 以降の投稿がまだ無いので、遷移率は次の投稿から出る。
+2026-11-29 以降の投稿がまだ無いので、遷移率は次の投稿から出る。
 
 ### 着地ページ 上位
 
@@ -20,9 +20,8 @@ SNS由来の着地は0件。
 |---|---|
 | / | 8 |
 | /spring-core-image/ | 4 |
+| (not set) | 2 |
 | /カナダワーホリ、学校に行くかどうかで何が変わ/ | 2 |
-|  | 1 |
-| (not set) | 1 |
 | /adult-english-pronunciation-age/ | 1 |
 | /ai-eikaiwa-vs-online-eikaiwa/ | 1 |
 | /category/英語コーチング/ | 1 |
@@ -31,13 +30,14 @@ SNS由来の着地は0件。
 | /domestic-immersion-english-continuous-learning/ | 1 |
 | /english-conversation-daily-effectiveness/ | 1 |
 | /move-abroad-without-english/ | 1 |
-| /online-english-lessons-90-days-success/ | 1 |
 | /run-core-image/ | 1 |
 | /ryugaku-soudan-shitsumon-10/ | 1 |
 | /sitemap.html | 1 |
 | /toeic-600-plateau-breakthrough-study/ | 1 |
 | /working-holiday-age-limit-strategy/ | 1 |
 | /working-holiday-english-anxiety/ | 1 |
+| /working-holiday-savings-amount/ | 1 |
+| /カナダワーホリの貯金は月いくら？-目標額別に、/ | 1 |
 
 ## ③ アフィリエイトリンクのクリック
 

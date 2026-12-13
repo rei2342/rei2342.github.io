@@ -1,14 +1,14 @@
-# GA4 アクセス 2026-12-12
+# GA4 アクセス 2026-12-13
 
 プロパティ 548880365 / 直近14日（当日を含む・当日分は確定前）
 
-- セッション **34** / ユーザー **29** / ページビュー **41**
+- セッション **33** / ユーザー **28** / ページビュー **40**
 
 ## 流入元
 
 | 参照元 | メディア | セッション | ユーザー |
 |---|---|---|---|
-| (direct) | (none) | 27 | 23 |
+| (direct) | (none) | 26 | 22 |
 | google | organic | 7 | 6 |
 
 ## 着地ページ × 流入元
@@ -19,8 +19,8 @@
 | /spring-core-image/ | (direct) | 2 |
 | /spring-core-image/ | google | 2 |
 | /カナダワーホリ、学校に行くかどうかで何が変わ/ | (direct) | 2 |
-|  | google | 1 |
 | (not set) | (direct) | 1 |
+| (not set) | google | 1 |
 | /adult-english-pronunciation-age/ | (direct) | 1 |
 | /ai-eikaiwa-vs-online-eikaiwa/ | google | 1 |
 | /category/英語コーチング/ | (direct) | 1 |
@@ -29,7 +29,6 @@
 | /domestic-immersion-english-continuous-learning/ | (direct) | 1 |
 | /english-conversation-daily-effectiveness/ | (direct) | 1 |
 | /move-abroad-without-english/ | (direct) | 1 |
-| /online-english-lessons-90-days-success/ | (direct) | 1 |
 | /run-core-image/ | google | 1 |
 | /ryugaku-soudan-shitsumon-10/ | (direct) | 1 |
 | /sitemap.html | (direct) | 1 |
@@ -67,7 +66,7 @@
 | 1 | 1 | 0.0分 | /domestic-immersion-english-continuous-learning/ |
 | 1 | 1 | 0.0分 | /english-conversation-daily-effectiveness/ |
 | 1 | 1 | 0.0分 | /move-abroad-without-english/ |
-| 1 | 1 | 0.0分 | /online-english-lessons-90-days-success/ |
 | 1 | 1 | 0.5分 | /run-core-image/ |
 | 1 | 1 | 0.0分 | /ryugaku-soudan-shitsumon-10/ |
+| 1 | 1 | 0.0分 | /sitemap.html |
 
