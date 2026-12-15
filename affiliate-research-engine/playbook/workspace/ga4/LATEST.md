@@ -1,23 +1,22 @@
-# GA4 アクセス 2026-12-14
+# GA4 アクセス 2026-12-15
 
 プロパティ 548880365 / 直近14日（当日を含む・当日分は確定前）
 
-- セッション **33** / ユーザー **28** / ページビュー **40**
+- セッション **29** / ユーザー **25** / ページビュー **36**
 
 ## 流入元
 
 | 参照元 | メディア | セッション | ユーザー |
 |---|---|---|---|
-| (direct) | (none) | 26 | 22 |
-| google | organic | 7 | 6 |
+| (direct) | (none) | 24 | 21 |
+| google | organic | 5 | 4 |
 
 ## 着地ページ × 流入元
 
 | 着地ページ | 参照元 | セッション |
 |---|---|---|
-| / | (direct) | 8 |
+| / | (direct) | 6 |
 | /spring-core-image/ | (direct) | 2 |
-| /spring-core-image/ | google | 2 |
 | /カナダワーホリ、学校に行くかどうかで何が変わ/ | (direct) | 2 |
 | (not set) | (direct) | 1 |
 | (not set) | google | 1 |
@@ -25,13 +24,13 @@
 | /ai-eikaiwa-vs-online-eikaiwa/ | google | 1 |
 | /category/英語コーチング/ | (direct) | 1 |
 | /come-core-image/ | google | 1 |
-| /core-image-english-words/ | google | 1 |
 | /domestic-immersion-english-continuous-learning/ | (direct) | 1 |
 | /english-conversation-daily-effectiveness/ | (direct) | 1 |
 | /move-abroad-without-english/ | (direct) | 1 |
 | /run-core-image/ | google | 1 |
 | /ryugaku-soudan-shitsumon-10/ | (direct) | 1 |
 | /sitemap.html | (direct) | 1 |
+| /spring-core-image/ | google | 1 |
 | /toeic-600-plateau-breakthrough-study/ | (direct) | 1 |
 | /working-holiday-age-limit-strategy/ | (direct) | 1 |
 | /working-holiday-english-anxiety/ | (direct) | 1 |
@@ -49,8 +48,8 @@
 
 | PV | セッション | 平均滞在 | ページ |
 |---|---|---|---|
-| 8 | 8 | 0.3分 | / |
-| 4 | 4 | 0.4分 | /spring-core-image/ |
+| 6 | 6 | 0.4分 | / |
+| 3 | 3 | 0.2分 | /spring-core-image/ |
 | 2 | 2 | 0.1分 | /category/core-image/ |
 | 2 | 1 | 0.2分 | /category/pronunciation/ |
 | 2 | 1 | 0.5分 | /hatsuon-counseling-shitsumon-10/ |
@@ -62,11 +61,11 @@
 | 1 | 1 | 0.4分 | /category/core-image/page/2/ |
 | 1 | 1 | 0.0分 | /category/英語コーチング/ |
 | 1 | 1 | 0.1分 | /come-core-image/ |
-| 1 | 1 | 0.2分 | /core-image-english-words/ |
 | 1 | 1 | 0.0分 | /domestic-immersion-english-continuous-learning/ |
 | 1 | 1 | 0.0分 | /english-conversation-daily-effectiveness/ |
 | 1 | 1 | 0.0分 | /move-abroad-without-english/ |
 | 1 | 1 | 0.5分 | /run-core-image/ |
 | 1 | 1 | 0.0分 | /ryugaku-soudan-shitsumon-10/ |
 | 1 | 1 | 0.0分 | /sitemap.html |
+| 1 | 1 | 0.0分 | /toeic-600-plateau-breakthrough-study/ |
 
