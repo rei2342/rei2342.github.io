@@ -2,7 +2,7 @@
  "schema_version": "site-daily-snapshot/1",
  "site": "sakura",
  "site_name": "sakura-eigo.com",
- "generated_at": "2026-12-16T22:57:52+09:00",
+ "generated_at": "2026-12-17T18:11:51+09:00",
  "stale_after_hours": 24,
  "value_status": {
   "measured": "実測できた。0 は「測って0だった」",
@@ -11,39 +11,39 @@
  },
  "articles": {
   "published_total": {
-   "value": null,
-   "status": "unavailable",
+   "value": 97,
+   "status": "measured",
    "source": "wordpress",
-   "observed_at": "2026-12-16T22:55:51+09:00",
-   "note": "取得に失敗: HTTPSConnectionPool(host='sakura-eigo.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?per_page=1&_fields=id&status=publish (Caused by ConnectTimeoutError(<HTTPSConnection(host='sakura-eigo.com', port=443) at 0x759323ffc110>, 'Connection to sakura-eigo.com timed out. (connect timeout=30)'))"
+   "observed_at": "2026-12-17T18:11:48+09:00",
+   "note": ""
   },
   "published_yesterday": {
-   "value": null,
-   "status": "unavailable",
+   "value": 0,
+   "status": "measured",
    "source": "wordpress",
-   "observed_at": "2026-12-16T22:56:21+09:00",
-   "note": "取得に失敗: HTTPSConnectionPool(host='sakura-eigo.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?per_page=1&_fields=id&status=publish&after=2026-12-15T00%3A00%3A00&before=2026-12-15T23%3A59%3A59 (Caused by ConnectTimeoutError(<HTTPSConnection(host='sakura-eigo.com', port=443) at 0x759323767410>, 'Connection to sakura-eigo.com timed out. (connect timeout=30)'))"
+   "observed_at": "2026-12-17T18:11:49+09:00",
+   "note": "2026-12-16（JST）に公開されたもの"
   },
   "updated_yesterday": {
-   "value": null,
-   "status": "unavailable",
+   "value": 0,
+   "status": "measured",
    "source": "wordpress",
-   "observed_at": "2026-12-16T22:56:51+09:00",
-   "note": "取得に失敗: HTTPSConnectionPool(host='sakura-eigo.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?per_page=1&_fields=id&status=publish&modified_after=2026-12-15T00%3A00%3A00&modified_before=2026-12-15T23%3A59%3A59 (Caused by ConnectTimeoutError(<HTTPSConnection(host='sakura-eigo.com', port=443) at 0x759323779610>, 'Connection to sakura-eigo.com timed out. (connect timeout=30)'))"
+   "observed_at": "2026-12-17T18:11:50+09:00",
+   "note": "2026-12-16（JST）に更新されたもの"
   },
   "drafts": {
-   "value": null,
-   "status": "unavailable",
+   "value": 2,
+   "status": "measured",
    "source": "wordpress",
-   "observed_at": "2026-12-16T22:57:22+09:00",
-   "note": "取得に失敗: HTTPSConnectionPool(host='sakura-eigo.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?per_page=1&_fields=id&status=draft (Caused by ConnectTimeoutError(<HTTPSConnection(host='sakura-eigo.com', port=443) at 0x75932377b490>, 'Connection to sakura-eigo.com timed out. (connect timeout=30)'))"
+   "observed_at": "2026-12-17T18:11:50+09:00",
+   "note": ""
   },
   "scheduled": {
-   "value": null,
-   "status": "unavailable",
+   "value": 0,
+   "status": "measured",
    "source": "wordpress",
-   "observed_at": "2026-12-16T22:57:52+09:00",
-   "note": "取得に失敗: HTTPSConnectionPool(host='sakura-eigo.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?per_page=1&_fields=id&status=future (Caused by ConnectTimeoutError(<HTTPSConnection(host='sakura-eigo.com', port=443) at 0x7593237854d0>, 'Connection to sakura-eigo.com timed out. (connect timeout=30)'))"
+   "observed_at": "2026-12-17T18:11:50+09:00",
+   "note": ""
   }
  },
  "sns": {
@@ -52,35 +52,35 @@
     "value": 0,
     "status": "measured",
     "source": "social_inventory",
-    "observed_at": "2026-12-16T22:57:52+09:00",
+    "observed_at": "2026-12-17T18:11:51+09:00",
     "note": "在庫の投稿履歴から実測"
    },
    "followers": {
     "value": null,
     "status": "unavailable",
     "source": "x_api",
-    "observed_at": "2026-12-16T22:57:52+09:00",
+    "observed_at": "2026-12-17T18:11:51+09:00",
     "note": "読み取り用のAPIを持っていない（投稿用トークンのみ）"
    },
    "views": {
     "value": null,
     "status": "unavailable",
     "source": "x_api",
-    "observed_at": "2026-12-16T22:57:52+09:00",
+    "observed_at": "2026-12-17T18:11:51+09:00",
     "note": "読み取り用のAPIを持っていない。画面からの手入力待ち"
    },
    "profile_visits": {
     "value": null,
     "status": "unavailable",
     "source": "x_api",
-    "observed_at": "2026-12-16T22:57:52+09:00",
+    "observed_at": "2026-12-17T18:11:51+09:00",
     "note": "同上"
    },
    "link_clicks": {
     "value": null,
     "status": "unavailable",
     "source": "x_api",
-    "observed_at": "2026-12-16T22:57:52+09:00",
+    "observed_at": "2026-12-17T18:11:51+09:00",
     "note": "同上"
    }
   },
@@ -89,35 +89,35 @@
     "value": 0,
     "status": "measured",
     "source": "social_inventory",
-    "observed_at": "2026-12-16T22:57:52+09:00",
+    "observed_at": "2026-12-17T18:11:51+09:00",
     "note": "在庫の投稿履歴から実測"
    },
    "followers": {
     "value": null,
     "status": "unavailable",
     "source": "threads_api",
-    "observed_at": "2026-12-16T22:57:52+09:00",
+    "observed_at": "2026-12-17T18:11:51+09:00",
     "note": "HTTP 400: {'error': {'message': 'Error validating access token: Session has expired on Sunday, 04-Oct-26 19:16:58 PDT. The current"
    },
    "views": {
     "value": null,
     "status": "measuring",
     "source": "threads_insights",
-    "observed_at": "2026-12-16T22:57:52+09:00",
-    "note": "2026-12-15 に出した投稿が無い"
+    "observed_at": "2026-12-17T18:11:51+09:00",
+    "note": "2026-12-16 に出した投稿が無い"
    },
    "profile_visits": {
     "value": null,
     "status": "unavailable",
     "source": "threads_api",
-    "observed_at": "2026-12-16T22:57:52+09:00",
+    "observed_at": "2026-12-17T18:11:51+09:00",
     "note": "アカウント単位のプロフィール表示は未取得。画面からの手入力待ち"
    },
    "link_clicks": {
     "value": null,
     "status": "unavailable",
     "source": "threads_api",
-    "observed_at": "2026-12-16T22:57:52+09:00",
+    "observed_at": "2026-12-17T18:11:51+09:00",
     "note": "Threads APIにリンククリックの指標が無い。GA4側で見る"
    }
   }
@@ -127,42 +127,42 @@
    "value": null,
    "status": "unavailable",
    "source": "asp_manual",
-   "observed_at": "2026-12-16T22:57:52+09:00",
+   "observed_at": "2026-12-17T18:11:51+09:00",
    "note": "ASP管理画面へのログイン取得はしない方針（規約とBAN回避）。手入力の台帳もまだ無い"
   },
   "affiliate_clicks": {
    "value": null,
    "status": "unavailable",
    "source": "asp_manual",
-   "observed_at": "2026-12-16T22:57:52+09:00",
+   "observed_at": "2026-12-17T18:11:51+09:00",
    "note": "ASP管理画面へのログイン取得はしない方針（規約とBAN回避）。手入力の台帳もまだ無い"
   },
   "conversions_pending": {
    "value": null,
    "status": "unavailable",
    "source": "asp_manual",
-   "observed_at": "2026-12-16T22:57:52+09:00",
+   "observed_at": "2026-12-17T18:11:51+09:00",
    "note": "ASP管理画面へのログイン取得はしない方針（規約とBAN回避）。手入力の台帳もまだ無い"
   },
   "conversions_confirmed": {
    "value": null,
    "status": "unavailable",
    "source": "asp_manual",
-   "observed_at": "2026-12-16T22:57:52+09:00",
+   "observed_at": "2026-12-17T18:11:51+09:00",
    "note": "ASP管理画面へのログイン取得はしない方針（規約とBAN回避）。手入力の台帳もまだ無い"
   },
   "revenue_pending": {
    "value": null,
    "status": "unavailable",
    "source": "asp_manual",
-   "observed_at": "2026-12-16T22:57:52+09:00",
+   "observed_at": "2026-12-17T18:11:51+09:00",
    "note": "ASP管理画面へのログイン取得はしない方針（規約とBAN回避）。手入力の台帳もまだ無い"
   },
   "revenue_confirmed": {
    "value": null,
    "status": "unavailable",
    "source": "asp_manual",
-   "observed_at": "2026-12-16T22:57:52+09:00",
+   "observed_at": "2026-12-17T18:11:51+09:00",
    "note": "ASP管理画面へのログイン取得はしない方針（規約とBAN回避）。手入力の台帳もまだ無い"
   }
  },
@@ -208,34 +208,9 @@
  },
  "collection_errors": [
   {
-   "block": "articles.published_total",
-   "reason": "HTTPSConnectionPool(host='sakura-eigo.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?per_page=1&_fields=id&status=publish (Caused by ConnectTimeoutError(<HTTPSConnection(host='sakura-eigo.com', port=443) at 0x759323ffc110>, 'Connection to sakura-eigo.com timed out. (connect tim",
-   "at": "2026-12-16T22:55:51+09:00"
-  },
-  {
-   "block": "articles.published_yesterday",
-   "reason": "HTTPSConnectionPool(host='sakura-eigo.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?per_page=1&_fields=id&status=publish&after=2026-12-15T00%3A00%3A00&before=2026-12-15T23%3A59%3A59 (Caused by ConnectTimeoutError(<HTTPSConnection(host='sakura-eigo.com', port=443) at 0x75932376",
-   "at": "2026-12-16T22:56:21+09:00"
-  },
-  {
-   "block": "articles.updated_yesterday",
-   "reason": "HTTPSConnectionPool(host='sakura-eigo.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?per_page=1&_fields=id&status=publish&modified_after=2026-12-15T00%3A00%3A00&modified_before=2026-12-15T23%3A59%3A59 (Caused by ConnectTimeoutError(<HTTPSConnection(host='sakura-eigo.com', port=",
-   "at": "2026-12-16T22:56:51+09:00"
-  },
-  {
-   "block": "articles.drafts",
-   "reason": "HTTPSConnectionPool(host='sakura-eigo.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?per_page=1&_fields=id&status=draft (Caused by ConnectTimeoutError(<HTTPSConnection(host='sakura-eigo.com', port=443) at 0x75932377b490>, 'Connection to sakura-eigo.com timed out. (connect timeo",
-   "at": "2026-12-16T22:57:22+09:00"
-  },
-  {
-   "block": "articles.scheduled",
-   "reason": "HTTPSConnectionPool(host='sakura-eigo.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?per_page=1&_fields=id&status=future (Caused by ConnectTimeoutError(<HTTPSConnection(host='sakura-eigo.com', port=443) at 0x7593237854d0>, 'Connection to sakura-eigo.com timed out. (connect time",
-   "at": "2026-12-16T22:57:52+09:00"
-  },
-  {
    "block": "sns.threads.user",
    "reason": "HTTP 400: {'error': {'message': 'Error validating access token: Session has expired on Sunday, 04-Oct-26 19:16:58 PDT. The current",
-   "at": "2026-12-16T22:57:52+09:00"
+   "at": "2026-12-17T18:11:51+09:00"
   }
  ],
  "human_actions": [
