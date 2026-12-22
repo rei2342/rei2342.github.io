@@ -1,4 +1,4 @@
-# 日次パトロール 2026-12-21
+# 日次パトロール 2026-12-22
 
 直近14日
 
@@ -12,14 +12,14 @@
 
 SNS由来の着地は0件。
 
-2026-12-07 以降の投稿がまだ無いので、遷移率は次の投稿から出る。
+2026-12-08 以降の投稿がまだ無いので、遷移率は次の投稿から出る。
 
 ### 着地ページ 上位
 
 | 着地ページ | セッション |
 |---|---|
-| / | 9 |
-| /spring-core-image/ | 3 |
+| / | 8 |
+| /spring-core-image/ | 4 |
 | /category/core-image/ | 2 |
 | /working-holiday-english-anxiety/ | 2 |
 | /working-holiday-english-level-needed/ | 2 |
@@ -29,6 +29,7 @@ SNS由来の着地は0件。
 | /canada-working-holiday-language-school-budget/ | 1 |
 | /cebu-1month-review/ | 1 |
 | /come-core-image/ | 1 |
+| /core-image-english-words/ | 1 |
 | /dmm-eikaiwa-beginner-consistency-check/ | 1 |
 | /english-coaching-3months-result/ | 1 |
 | /free-study-abroad-agent-bias/ | 1 |
@@ -37,7 +38,6 @@ SNS由来の着地は0件。
 | /privacy-policy/ | 1 |
 | /run-core-image/ | 1 |
 | /ryugaku-soudan-shitsumon-10/ | 1 |
-| /sitemap.html | 1 |
 
 ## ③ アフィリエイトリンクのクリック
 

@@ -1,23 +1,25 @@
-# GA4 アクセス 2026-12-21
+# GA4 アクセス 2026-12-22
 
 プロパティ 548880365 / 直近14日（当日を含む・当日分は確定前）
 
-- セッション **38** / ユーザー **34** / ページビュー **48**
+- セッション **38** / ユーザー **34** / ページビュー **49**
 
 ## 流入元
 
 | 参照元 | メディア | セッション | ユーザー |
 |---|---|---|---|
-| (direct) | (none) | 33 | 30 |
-| google | organic | 5 | 4 |
+| (direct) | (none) | 31 | 28 |
+| google | organic | 6 | 5 |
+| duckduckgo | organic | 1 | 1 |
 
 ## 着地ページ × 流入元
 
 | 着地ページ | 参照元 | セッション |
 |---|---|---|
-| / | (direct) | 9 |
+| / | (direct) | 8 |
 | /category/core-image/ | (direct) | 2 |
 | /spring-core-image/ | (direct) | 2 |
+| /spring-core-image/ | google | 2 |
 | /working-holiday-english-anxiety/ | (direct) | 2 |
 | /working-holiday-english-level-needed/ | (direct) | 2 |
 | (not set) | google | 1 |
@@ -26,6 +28,7 @@
 | /canada-working-holiday-language-school-budget/ | (direct) | 1 |
 | /cebu-1month-review/ | (direct) | 1 |
 | /come-core-image/ | (direct) | 1 |
+| /core-image-english-words/ | duckduckgo | 1 |
 | /dmm-eikaiwa-beginner-consistency-check/ | (direct) | 1 |
 | /english-coaching-3months-result/ | (direct) | 1 |
 | /free-study-abroad-agent-bias/ | google | 1 |
@@ -35,9 +38,7 @@
 | /run-core-image/ | google | 1 |
 | /ryugaku-soudan-shitsumon-10/ | (direct) | 1 |
 | /sitemap.html | (direct) | 1 |
-| /spring-core-image/ | google | 1 |
 | /working-holiday-age-limit-strategy/ | (direct) | 1 |
-| /working-holiday-savings-amount/ | (direct) | 1 |
 | /カナダワーホリ、学校に行くかどうかで何が変わ/ | (direct) | 1 |
 | /カナダワーホリの貯金は月いくら？-目標額別に、/ | (direct) | 1 |
 | /プロフィール/ | (direct) | 1 |
@@ -52,9 +53,9 @@
 
 | PV | セッション | 平均滞在 | ページ |
 |---|---|---|---|
-| 9 | 9 | 0.2分 | / |
+| 8 | 8 | 0.0分 | / |
 | 4 | 4 | 0.0分 | /category/core-image/ |
-| 3 | 3 | 0.2分 | /spring-core-image/ |
+| 4 | 4 | 0.2分 | /spring-core-image/ |
 | 2 | 1 | 0.2分 | /category/pronunciation/ |
 | 2 | 1 | 0.5分 | /hatsuon-counseling-shitsumon-10/ |
 | 2 | 2 | 0.0分 | /sitemap.html |
@@ -68,8 +69,8 @@
 | 1 | 1 | 0.4分 | /category/core-image/page/2/ |
 | 1 | 1 | 0.0分 | /cebu-1month-review/ |
 | 1 | 1 | 0.0分 | /come-core-image/ |
+| 1 | 1 | 1.5分 | /core-image-english-words/ |
 | 1 | 1 | 0.0分 | /dmm-eikaiwa-beginner-consistency-check/ |
 | 1 | 1 | 0.0分 | /english-coaching-3months-result/ |
 | 1 | 1 | 1.0分 | /free-study-abroad-agent-bias/ |
-| 1 | 1 | 0.0分 | /have-core-image/ |
 

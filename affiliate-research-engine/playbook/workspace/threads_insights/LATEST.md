@@ -1,11 +1,11 @@
-# Threads 数字 2026-12-21
+# Threads 数字 2026-12-22
 
-測定 2026-12-21T10:00:18.360642+00:00
+測定 2026-12-22T09:47:14.163315+00:00
 
 ## 取得できなかったアカウント
 
-- **さくら**: HTTP 400: {"error":{"message":"Error validating access token: Session has expired on Sunday, 04-Oct-26 19:16:58 PDT. The current time is Monday, 21-Dec-26 02:00:18 PST.","code":190,"type":"OAuthException","erro
-- **AKIRA**: HTTP 400: {"error":{"message":"Error validating access token: Session has expired on Sunday, 04-Oct-26 18:28:39 PDT. The current time is Monday, 21-Dec-26 02:00:18 PST.","code":190,"type":"OAuthException","erro
+- **さくら**: HTTP 400: {"error":{"message":"Error validating access token: Session has expired on Sunday, 04-Oct-26 19:16:58 PDT. The current time is Tuesday, 22-Dec-26 01:47:14 PST.","code":190,"type":"OAuthException","err
+- **AKIRA**: HTTP 400: {"error":{"message":"Error validating access token: Session has expired on Sunday, 04-Oct-26 18:28:39 PDT. The current time is Tuesday, 22-Dec-26 01:47:14 PST.","code":190,"type":"OAuthException","err
 
 トークンは60日程度で失効します。切れていれば取り直してください。
 
