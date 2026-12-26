@@ -1,15 +1,15 @@
-# GA4 アクセス 2026-12-25
+# GA4 アクセス 2026-12-26
 
 プロパティ 548880365 / 直近14日（当日を含む・当日分は確定前）
 
-- セッション **35** / ユーザー **32** / ページビュー **46**
+- セッション **34** / ユーザー **32** / ページビュー **45**
 
 ## 流入元
 
 | 参照元 | メディア | セッション | ユーザー |
 |---|---|---|---|
-| (direct) | (none) | 28 | 26 |
-| google | organic | 5 | 4 |
+| (direct) | (none) | 28 | 27 |
+| google | organic | 4 | 3 |
 | bing | organic | 1 | 1 |
 | duckduckgo | organic | 1 | 1 |
 
@@ -19,10 +19,9 @@
 |---|---|---|
 | / | (direct) | 6 |
 | /category/core-image/ | (direct) | 2 |
-| /spring-core-image/ | (direct) | 2 |
-| /spring-core-image/ | google | 2 |
 | /working-holiday-english-level-needed/ | (direct) | 2 |
 | (not set) | google | 1 |
+| /adult-study-abroad-cost-real/ | (direct) | 1 |
 | /australia-working-holiday-cost/ | (direct) | 1 |
 | /business-english-needed-cannot/ | (direct) | 1 |
 | /canada-working-holiday-language-school-budget/ | (direct) | 1 |
@@ -37,10 +36,12 @@
 | /kaisha-eigo-hitsuyo/ | (direct) | 1 |
 | /kids-english-when-to-start/ | (direct) | 1 |
 | /kyoshitsu-vs-online/ | (direct) | 1 |
+| /philippines-study-abroad-adult/ | (direct) | 1 |
 | /privacy-policy/ | (direct) | 1 |
 | /run-core-image/ | google | 1 |
 | /ryugaku-soudan-shitsumon-10/ | (direct) | 1 |
 | /set-core-image/ | bing | 1 |
+| /spring-core-image/ | google | 1 |
 | /working-holiday-english-anxiety/ | (direct) | 1 |
 | /カナダワーホリの貯金は月いくら？-目標額別に、/ | (direct) | 1 |
 
@@ -56,10 +57,10 @@
 |---|---|---|---|
 | 6 | 6 | 0.0分 | / |
 | 4 | 4 | 0.0分 | /category/core-image/ |
-| 4 | 4 | 0.2分 | /spring-core-image/ |
 | 2 | 1 | 0.2分 | /category/pronunciation/ |
 | 2 | 1 | 0.5分 | /hatsuon-counseling-shitsumon-10/ |
 | 2 | 2 | 0.0分 | /working-holiday-english-level-needed/ |
+| 1 | 1 | 0.0分 | /adult-study-abroad-cost-real/ |
 | 1 | 1 | 0.0分 | /australia-working-holiday-cost/ |
 | 1 | 1 | 0.2分 | /author/sakura/ |
 | 1 | 1 | 0.0分 | /business-english-needed-cannot/ |
