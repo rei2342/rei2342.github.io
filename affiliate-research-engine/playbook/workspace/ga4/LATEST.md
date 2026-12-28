@@ -1,14 +1,14 @@
-# GA4 アクセス 2026-12-27
+# GA4 アクセス 2026-12-28
 
 プロパティ 548880365 / 直近14日（当日を含む・当日分は確定前）
 
-- セッション **35** / ユーザー **34** / ページビュー **38**
+- セッション **41** / ユーザー **40** / ページビュー **44**
 
 ## 流入元
 
 | 参照元 | メディア | セッション | ユーザー |
 |---|---|---|---|
-| (direct) | (none) | 31 | 30 |
+| (direct) | (none) | 37 | 36 |
 | google | organic | 2 | 2 |
 | bing | organic | 1 | 1 |
 | duckduckgo | organic | 1 | 1 |
@@ -17,8 +17,9 @@
 
 | 着地ページ | 参照元 | セッション |
 |---|---|---|
-| / | (direct) | 7 |
+| / | (direct) | 8 |
 | /category/core-image/ | (direct) | 2 |
+| /dmm-eikaiwa-beginner-consistency-check/ | (direct) | 2 |
 | /working-holiday-english-level-needed/ | (direct) | 2 |
 | /adult-english-pronunciation-age/ | (direct) | 1 |
 | /adult-study-abroad-cost-real/ | (direct) | 1 |
@@ -28,7 +29,7 @@
 | /cebu-1month-review/ | (direct) | 1 |
 | /come-core-image/ | (direct) | 1 |
 | /core-image-english-words/ | duckduckgo | 1 |
-| /dmm-eikaiwa-beginner-consistency-check/ | (direct) | 1 |
+| /english-coaching-12-questions/ | (direct) | 1 |
 | /english-coaching-3months-result/ | (direct) | 1 |
 | /free-study-abroad-agent-bias/ | google | 1 |
 | /have-core-image/ | (direct) | 1 |
@@ -37,13 +38,16 @@
 | /kaisha-eigo-hitsuyo/ | (direct) | 1 |
 | /kids-english-when-to-start/ | (direct) | 1 |
 | /kyoshitsu-vs-online/ | (direct) | 1 |
+| /philippines-study-abroad-adult-costs/ | (direct) | 1 |
 | /philippines-study-abroad-adult/ | (direct) | 1 |
 | /privacy-policy/ | (direct) | 1 |
 | /ryugaku-soudan-shitsumon-10/ | (direct) | 1 |
 | /set-core-image/ | bing | 1 |
 | /spring-core-image/ | google | 1 |
 | /working-holiday-english-anxiety/ | (direct) | 1 |
+| /working-holiday-savings-amount/ | (direct) | 1 |
 | /カナダワーホリの貯金は月いくら？-目標額別に、/ | (direct) | 1 |
+| /プロフィール/ | (direct) | 1 |
 
 ### そのうちSNS由来だけ
 
@@ -55,8 +59,9 @@
 
 | PV | セッション | 平均滞在 | ページ |
 |---|---|---|---|
-| 7 | 7 | 0.0分 | / |
+| 8 | 8 | 0.0分 | / |
 | 2 | 2 | 0.0分 | /category/core-image/ |
+| 2 | 2 | 0.0分 | /dmm-eikaiwa-beginner-consistency-check/ |
 | 2 | 2 | 0.0分 | /working-holiday-english-level-needed/ |
 | 1 | 1 | 0.0分 | /adult-english-pronunciation-age/ |
 | 1 | 1 | 0.0分 | /adult-study-abroad-cost-real/ |
@@ -66,7 +71,7 @@
 | 1 | 1 | 0.0分 | /cebu-1month-review/ |
 | 1 | 1 | 0.0分 | /come-core-image/ |
 | 1 | 1 | 1.5分 | /core-image-english-words/ |
-| 1 | 1 | 0.0分 | /dmm-eikaiwa-beginner-consistency-check/ |
+| 1 | 1 | 0.0分 | /english-coaching-12-questions/ |
 | 1 | 1 | 0.0分 | /english-coaching-3months-result/ |
 | 1 | 1 | 1.0分 | /free-study-abroad-agent-bias/ |
 | 1 | 1 | 0.1分 | /get-core-image/ |
@@ -74,5 +79,4 @@
 | 1 | 1 | 0.0分 | /hot-core-image/ |
 | 1 | 1 | 0.0分 | /japanese-teacher-online-english/ |
 | 1 | 1 | 0.0分 | /kaisha-eigo-hitsuyo/ |
-| 1 | 1 | 0.1分 | /kids-english-when-to-start/ |
 
