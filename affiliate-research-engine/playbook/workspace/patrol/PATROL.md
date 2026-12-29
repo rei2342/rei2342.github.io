@@ -1,4 +1,4 @@
-# 日次パトロール 2026-12-28
+# 日次パトロール 2026-12-29
 
 直近14日
 
@@ -8,11 +8,11 @@
 
 ## ② 記事に着地した数（GA4 / プロパティ548880365）
 
-- 全流入 **41** セッション / うちSNS由来 **0**
+- 全流入 **44** セッション / うちSNS由来 **0**
 
 SNS由来の着地は0件。
 
-2026-12-14 以降の投稿がまだ無いので、遷移率は次の投稿から出る。
+2026-12-15 以降の投稿がまだ無いので、遷移率は次の投稿から出る。
 
 ### 着地ページ 上位
 
@@ -26,6 +26,7 @@ SNS由来の着地は0件。
 | /adult-study-abroad-cost-real/ | 1 |
 | /australia-working-holiday-cost/ | 1 |
 | /business-english-needed-cannot/ | 1 |
+| /business-english-study-method/ | 1 |
 | /canada-working-holiday-language-school-budget/ | 1 |
 | /cebu-1month-review/ | 1 |
 | /come-core-image/ | 1 |
@@ -34,10 +35,9 @@ SNS由来の着地は0件。
 | /english-coaching-3months-result/ | 1 |
 | /free-study-abroad-agent-bias/ | 1 |
 | /have-core-image/ | 1 |
+| /hold-core-image/ | 1 |
 | /hot-core-image/ | 1 |
 | /japanese-teacher-online-english/ | 1 |
-| /kaisha-eigo-hitsuyo/ | 1 |
-| /kids-english-when-to-start/ | 1 |
 
 ## ③ アフィリエイトリンクのクリック
 
