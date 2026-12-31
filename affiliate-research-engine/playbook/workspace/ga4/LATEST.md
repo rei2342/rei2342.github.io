@@ -1,4 +1,4 @@
-# GA4 アクセス 2026-12-30
+# GA4 アクセス 2026-12-31
 
 プロパティ 548880365 / 直近14日（当日を含む・当日分は確定前）
 
@@ -26,7 +26,7 @@
 | /australia-working-holiday-cost/ | (direct) | 1 |
 | /business-english-needed-cannot/ | (direct) | 1 |
 | /business-english-study-method/ | (direct) | 1 |
-| /canada-working-holiday-language-school-budget/ | (direct) | 1 |
+| /category/ryugaku-agent-cost/ | (direct) | 1 |
 | /cebu-1month-review/ | (direct) | 1 |
 | /come-core-image/ | (direct) | 1 |
 | /core-image-english-words/ | duckduckgo | 1 |
@@ -47,7 +47,7 @@
 | /set-core-image/ | bing | 1 |
 | /spring-core-image/ | google | 1 |
 | /study-abroad-agent-comparison/ | (direct) | 1 |
-| /working-holiday-english-anxiety/ | (direct) | 1 |
+| /study-abroad-insurance-1year-cost/ | (direct) | 1 |
 | /working-holiday-savings-amount/ | (direct) | 1 |
 | /カナダワーホリの貯金は月いくら？-目標額別に、/ | (direct) | 1 |
 | /カナダワーホリの費用を7つに分ける｜学校あり・/ | (direct) | 1 |
@@ -72,7 +72,7 @@
 | 1 | 1 | 0.0分 | /australia-working-holiday-cost/ |
 | 1 | 1 | 0.0分 | /business-english-needed-cannot/ |
 | 1 | 1 | 0.0分 | /business-english-study-method/ |
-| 1 | 1 | 0.0分 | /canada-working-holiday-language-school-budget/ |
+| 1 | 1 | 0.0分 | /category/ryugaku-agent-cost/ |
 | 1 | 1 | 0.0分 | /cebu-1month-review/ |
 | 1 | 1 | 0.0分 | /come-core-image/ |
 | 1 | 1 | 1.5分 | /core-image-english-words/ |

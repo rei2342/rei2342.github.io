@@ -1,4 +1,4 @@
-# 日次パトロール 2026-12-30
+# 日次パトロール 2026-12-31
 
 直近14日
 
@@ -12,7 +12,7 @@
 
 SNS由来の着地は0件。
 
-2026-12-16 以降の投稿がまだ無いので、遷移率は次の投稿から出る。
+2026-12-17 以降の投稿がまだ無いので、遷移率は次の投稿から出る。
 
 ### 着地ページ 上位
 
@@ -27,7 +27,7 @@ SNS由来の着地は0件。
 | /australia-working-holiday-cost/ | 1 |
 | /business-english-needed-cannot/ | 1 |
 | /business-english-study-method/ | 1 |
-| /canada-working-holiday-language-school-budget/ | 1 |
+| /category/ryugaku-agent-cost/ | 1 |
 | /cebu-1month-review/ | 1 |
 | /come-core-image/ | 1 |
 | /core-image-english-words/ | 1 |
