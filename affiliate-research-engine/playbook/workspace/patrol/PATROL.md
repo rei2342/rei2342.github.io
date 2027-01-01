@@ -1,4 +1,4 @@
-# 日次パトロール 2026-12-31
+# 日次パトロール 2027-01-01
 
 直近14日
 
@@ -8,20 +8,19 @@
 
 ## ② 記事に着地した数（GA4 / プロパティ548880365）
 
-- 全流入 **45** セッション / うちSNS由来 **0**
+- 全流入 **46** セッション / うちSNS由来 **0**
 
 SNS由来の着地は0件。
 
-2026-12-17 以降の投稿がまだ無いので、遷移率は次の投稿から出る。
+2026-12-18 以降の投稿がまだ無いので、遷移率は次の投稿から出る。
 
 ### 着地ページ 上位
 
 | 着地ページ | セッション |
 |---|---|
-| / | 8 |
+| / | 9 |
 | /category/core-image/ | 2 |
 | /dmm-eikaiwa-beginner-consistency-check/ | 2 |
-| /working-holiday-english-level-needed/ | 2 |
 | /adult-english-pronunciation-age/ | 1 |
 | /adult-study-abroad-cost-real/ | 1 |
 | /australia-working-holiday-cost/ | 1 |
@@ -38,6 +37,7 @@ SNS由来の着地は0件。
 | /hold-core-image/ | 1 |
 | /hot-core-image/ | 1 |
 | /japanese-teacher-online-english/ | 1 |
+| /kaisha-eigo-hitsuyo/ | 1 |
 
 ## ③ アフィリエイトリンクのクリック
 

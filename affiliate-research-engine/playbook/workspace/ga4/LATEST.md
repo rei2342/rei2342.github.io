@@ -1,14 +1,14 @@
-# GA4 アクセス 2026-12-31
+# GA4 アクセス 2027-01-01
 
 プロパティ 548880365 / 直近14日（当日を含む・当日分は確定前）
 
-- セッション **45** / ユーザー **44** / ページビュー **48**
+- セッション **46** / ユーザー **46** / ページビュー **49**
 
 ## 流入元
 
 | 参照元 | メディア | セッション | ユーザー |
 |---|---|---|---|
-| (direct) | (none) | 40 | 39 |
+| (direct) | (none) | 41 | 41 |
 | google | organic | 3 | 3 |
 | bing | organic | 1 | 1 |
 | duckduckgo | organic | 1 | 1 |
@@ -17,10 +17,9 @@
 
 | 着地ページ | 参照元 | セッション |
 |---|---|---|
-| / | (direct) | 8 |
+| / | (direct) | 9 |
 | /category/core-image/ | (direct) | 2 |
 | /dmm-eikaiwa-beginner-consistency-check/ | (direct) | 2 |
-| /working-holiday-english-level-needed/ | (direct) | 2 |
 | /adult-english-pronunciation-age/ | (direct) | 1 |
 | /adult-study-abroad-cost-real/ | (direct) | 1 |
 | /australia-working-holiday-cost/ | (direct) | 1 |
@@ -48,6 +47,8 @@
 | /spring-core-image/ | google | 1 |
 | /study-abroad-agent-comparison/ | (direct) | 1 |
 | /study-abroad-insurance-1year-cost/ | (direct) | 1 |
+| /toeic-500-to-600/ | (direct) | 1 |
+| /working-holiday-english-level-needed/ | (direct) | 1 |
 | /working-holiday-savings-amount/ | (direct) | 1 |
 | /カナダワーホリの貯金は月いくら？-目標額別に、/ | (direct) | 1 |
 | /カナダワーホリの費用を7つに分ける｜学校あり・/ | (direct) | 1 |
@@ -63,10 +64,9 @@
 
 | PV | セッション | 平均滞在 | ページ |
 |---|---|---|---|
-| 8 | 8 | 0.0分 | / |
+| 9 | 9 | 0.0分 | / |
 | 2 | 2 | 0.0分 | /category/core-image/ |
 | 2 | 2 | 0.0分 | /dmm-eikaiwa-beginner-consistency-check/ |
-| 2 | 2 | 0.0分 | /working-holiday-english-level-needed/ |
 | 1 | 1 | 0.0分 | /adult-english-pronunciation-age/ |
 | 1 | 1 | 0.0分 | /adult-study-abroad-cost-real/ |
 | 1 | 1 | 0.0分 | /australia-working-holiday-cost/ |
@@ -83,4 +83,5 @@
 | 1 | 1 | 0.0分 | /have-core-image/ |
 | 1 | 1 | 3.2分 | /hold-core-image/ |
 | 1 | 1 | 0.0分 | /hot-core-image/ |
+| 1 | 1 | 0.0分 | /japanese-teacher-online-english/ |
 
