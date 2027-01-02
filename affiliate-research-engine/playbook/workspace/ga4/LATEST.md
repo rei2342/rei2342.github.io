@@ -1,4 +1,4 @@
-# GA4 アクセス 2027-01-01
+# GA4 アクセス 2027-01-02
 
 プロパティ 548880365 / 直近14日（当日を含む・当日分は確定前）
 
@@ -8,21 +8,24 @@
 
 | 参照元 | メディア | セッション | ユーザー |
 |---|---|---|---|
-| (direct) | (none) | 41 | 41 |
-| google | organic | 3 | 3 |
+| (direct) | (none) | 40 | 40 |
+| google | organic | 2 | 2 |
 | bing | organic | 1 | 1 |
 | duckduckgo | organic | 1 | 1 |
+| factbites.com | referral | 1 | 1 |
+| simplyhired.com | referral | 1 | 1 |
 
 ## 着地ページ × 流入元
 
 | 着地ページ | 参照元 | セッション |
 |---|---|---|
-| / | (direct) | 9 |
+| / | (direct) | 11 |
 | /category/core-image/ | (direct) | 2 |
 | /dmm-eikaiwa-beginner-consistency-check/ | (direct) | 2 |
+| / | factbites.com | 1 |
+| / | simplyhired.com | 1 |
 | /adult-english-pronunciation-age/ | (direct) | 1 |
 | /adult-study-abroad-cost-real/ | (direct) | 1 |
-| /australia-working-holiday-cost/ | (direct) | 1 |
 | /business-english-needed-cannot/ | (direct) | 1 |
 | /business-english-study-method/ | (direct) | 1 |
 | /category/ryugaku-agent-cost/ | (direct) | 1 |
@@ -30,9 +33,6 @@
 | /come-core-image/ | (direct) | 1 |
 | /core-image-english-words/ | duckduckgo | 1 |
 | /english-coaching-12-questions/ | (direct) | 1 |
-| /english-coaching-3months-result/ | (direct) | 1 |
-| /free-study-abroad-agent-bias/ | google | 1 |
-| /have-core-image/ | (direct) | 1 |
 | /hold-core-image/ | google | 1 |
 | /hot-core-image/ | (direct) | 1 |
 | /japanese-teacher-online-english/ | (direct) | 1 |
@@ -64,12 +64,11 @@
 
 | PV | セッション | 平均滞在 | ページ |
 |---|---|---|---|
-| 9 | 9 | 0.0分 | / |
+| 13 | 13 | 0.0分 | / |
 | 2 | 2 | 0.0分 | /category/core-image/ |
 | 2 | 2 | 0.0分 | /dmm-eikaiwa-beginner-consistency-check/ |
 | 1 | 1 | 0.0分 | /adult-english-pronunciation-age/ |
 | 1 | 1 | 0.0分 | /adult-study-abroad-cost-real/ |
-| 1 | 1 | 0.0分 | /australia-working-holiday-cost/ |
 | 1 | 1 | 0.0分 | /business-english-needed-cannot/ |
 | 1 | 1 | 0.0分 | /business-english-study-method/ |
 | 1 | 1 | 0.0分 | /category/ryugaku-agent-cost/ |
@@ -77,11 +76,12 @@
 | 1 | 1 | 0.0分 | /come-core-image/ |
 | 1 | 1 | 1.5分 | /core-image-english-words/ |
 | 1 | 1 | 0.0分 | /english-coaching-12-questions/ |
-| 1 | 1 | 0.0分 | /english-coaching-3months-result/ |
-| 1 | 1 | 1.0分 | /free-study-abroad-agent-bias/ |
 | 1 | 1 | 0.1分 | /get-core-image/ |
-| 1 | 1 | 0.0分 | /have-core-image/ |
 | 1 | 1 | 3.2分 | /hold-core-image/ |
 | 1 | 1 | 0.0分 | /hot-core-image/ |
 | 1 | 1 | 0.0分 | /japanese-teacher-online-english/ |
+| 1 | 1 | 0.0分 | /kaisha-eigo-hitsuyo/ |
+| 1 | 1 | 0.1分 | /kids-english-when-to-start/ |
+| 1 | 1 | 0.0分 | /kyoshitsu-vs-online/ |
+| 1 | 1 | 0.0分 | /philippines-study-abroad-adult-costs/ |
 
